@@ -1,4 +1,4 @@
-<a href="https://vinfayz.xyz"><img src="assets/banner.svg" alt="Mohd Faij · VINFAYZ" width="100%"></a>
+<a href="https://vinfayz.xyz"><img src="assets/banner.svg" alt="VINFAYZ by Mohd Faij" width="100%"></a>
 
 <p align="center">
   <a href="https://vinfayz.xyz">
